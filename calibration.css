@@ -1,0 +1,105 @@
+.home-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #b93a26;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Change background color on hover */
+.home-button:hover {
+    background-color: #616159;
+}
+
+.request-link {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #f01111;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 26px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 1px solid transparent; /* border color change on focus */
+    margin-left: 20px;
+}
+
+.request-link:hover {
+    background-color: #585849;
+}
+
+.request-link:focus {
+    border-color: #5c68e6;
+    outline: none;
+}
+        
+
+.form-container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input, .form-group textarea {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: right 20px;
+}
+
+.form-group textarea {
+    height: 150px;
+}
+
+.submit-button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.submit-button:hover {
+    background-color: #45a049;
+}
+.Container {
+    margin-top: 20px; /* Adds a gap between navbar and image */
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+  }
+
+  .content-image {
+    width: 300px; /* Adjust the width of the image as needed */
+    height: auto;
+  }
+
+.text-content p {
+    margin-bottom: 10px; /* Adds space between text lines */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px; /* Adjust text size */
+    margin-left: 20px;
+  }

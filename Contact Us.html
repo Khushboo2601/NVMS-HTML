@@ -1,0 +1,34 @@
+<html>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/calibration.css">
+    <title>Contact Form</title>
+    <a href="/index.html" class="home-button">Home</a>
+    </head>
+    
+    <body>
+        <div class="form-container">
+            <h1 style="color: brown; margin-top: 50px; margin-left: 20px;;">Contact Us</h1>
+            <h2>Thanks for reaching out to NVMS! Please fill out the form below so we can connect you with the right team member to best support your needs.</h2>
+            <form action="submit-service-request.php" method="post">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">Message:</label>
+                    <textarea id="service" name="service" required></textarea>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </body>
+    </html>
+</html>

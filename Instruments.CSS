@@ -1,0 +1,50 @@
+.NVMS_Services_Container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+    padding: 10px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+    .NVMS_Services_Container {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+}
+
+/* Set the image to take a certain portion of the container's width */
+.NVMS_Services_Container img {
+    width: 30%; /* Adjust this percentage to control the image-to-text ratio */
+    max-width: 250px; /* Limits image size on larger screens */
+    height: auto;
+    margin-right: 20px;
+}
+
+/* Styling for text container */
+.text-bottom {
+    max-width: 600px;
+    margin: 20px;
+    padding: 10px;
+    line-height: 1.6;
+}
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+    .NVMS_Services_Container {
+        margin: 10px; /* Reduced margin for smaller screens */
+        padding: 5px;
+    }
+
+    .NVMS_Services_Container h2 {
+        font-size: 1.5em;  /* Adjust font size */
+    }
+}
+
+@media (min-width: 768px) {
+    .NVMS_Services_Container {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+}
